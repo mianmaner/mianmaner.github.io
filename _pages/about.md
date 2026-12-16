@@ -26,18 +26,18 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 <!-- - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - ~~*2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
-- *2026.08*, One paper **"HierDiff"** has been accepted by EMNLP 2026. 🎉🎉
+- *2026.08*, One paper has been accepted by EMNLP 2026. 🎉🎉
 
-- *2026.01*, One paper **"VarParser"** has been accepted by WWW 2026 <b style="color: rgb(242,103,103);">(Oral, 317/3370, Top 9.4%)</b>. 🎉🎉
+- *2026.01*, One paper has been accepted by WWW 2026 (Selected as Oral, Top 9.4%). 🎉🎉
 
-- *2025.07*, One paper **"TMC"** has been accepted by ISSRE 2025 (Best Research Paper Candidate). 🎉🎉
+- *2025.07*, One paper has been accepted by ISSRE 2025 (Best Research Paper Candidate). 🎉🎉
 
 ****
 # 📝 Publications
 
-1. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs. In Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Findings). (Tsinghua-A). \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
+1. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs. In Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A). \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
 
-2. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing. In the 2026 ACM Web Conference (WWW 2026). (CCF-A). <b style="color: rgb(242,103,103);">Oral, 317/3370, Top 9.4%</b>. \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
+2. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing. In the 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, Top 9.4%). \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
 
 3. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026), Poster.
 
