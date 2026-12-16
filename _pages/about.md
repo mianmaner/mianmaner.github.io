@@ -26,7 +26,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 <!-- - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - ~~*2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
-- *2026.08*, One paper **"HierDiff"** has been accepted by EMNLP 2026 findings. 🎉🎉
+- *2026.08*, One paper **"HierDiff"** has been accepted by EMNLP 2026. 🎉🎉
 
 - *2026.01*, One paper **"VarParser"** has been accepted by WWW 2026 <b style="color: rgb(242,103,103);">(Oral, 317/3370, Top 9.4%)</b>. 🎉🎉
 
@@ -73,6 +73,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- *2026.11 - present*, Cognitive Recommendation Team, Shoucai Recommendation Algorithm, Taobao & Tmall Group, Alibaba.
+- *2026.11 - present*, Shoucai Recommendation Algorithm, Taobao & Tmall Group, Alibaba.
 - *2026.04 - 2026.10*, Ranking Group of Recommendation Model Department and AgentX Team, Kuaishou.
 <!-- - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
