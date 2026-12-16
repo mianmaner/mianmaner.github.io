@@ -37,7 +37,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 
 - <b style="color: #224B8D;">\[EMNLP 2026\]</b> **HierDiff: Enhancing Large Language Models for Commit Message Generation with Hierarchical Diffs**.  
   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li.  
-  In the findings of the 2026 Conference on Empirical Methods in Natural Language Processing. <b style="color:#3B866E;">(Tsinghua-A)</b>
+  In the findings of the 2026 Conference on Empirical Methods in Natural Language Processing. \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]  <b style="color:#3B866E;">(Tsinghua-A)</b>
 
 - <b style="color: #224B8D;">\[WWW 2026\]</b> **VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing**.  
   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li.  
