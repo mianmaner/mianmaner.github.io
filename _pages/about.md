@@ -35,20 +35,20 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 ****
 # 📝 Publications
 
-1. HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs.<br> \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
-   **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A)
+1. HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs. \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]<br>
+   **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. In Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A)
 
-2. VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing.<br> \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
-   **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) 
+2. VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing. \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]<br>
+   **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. In 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) 
 
 3. Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization.<br>
-   **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. Companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026) (CCF-A).
+   **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. In Companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026) (CCF-A).
 
-4. Too Many Cooks: Assessing the Need for Multi-Source Data in Microservice Failure Diagnosis.<br> \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
-   Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, **Jinrui Sun**, and Dan Pei. 2025 IEEE International Symposium on Software Reliability Engineering (ISSRE 2025). (CCF-B)
+4. Too Many Cooks: Assessing the Need for Multi-Source Data in Microservice Failure Diagnosis. \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]<br>
+   Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, **Jinrui Sun**, and Dan Pei. In 2025 IEEE International Symposium on Software Reliability Engineering (ISSRE 2025). (CCF-B)
 
-5. Giving Every Modality a Voice in Microservice Failure Diagnosis via Multimodal Adaptive Optimization.<br> \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
-   Lei Tao, Shenglin Zhang, Zedong Jia, **Jinrui Sun**, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. 2024 IEEE/ACM International Conference on Automated Software Engineering (ASE 2024). (CCF-A)
+5. Giving Every Modality a Voice in Microservice Failure Diagnosis via Multimodal Adaptive Optimization. \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]<br>
+   Lei Tao, Shenglin Zhang, Zedong Jia, **Jinrui Sun**, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In 2024 IEEE/ACM International Conference on Automated Software Engineering (ASE 2024). (CCF-A)
 
 # 🏅 Honors and Awards
 - *2025-2026*, Luoyuehua Scholarship, Peking University.
