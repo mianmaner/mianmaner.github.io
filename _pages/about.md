@@ -39,7 +39,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 
 2. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing. In the 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, Top 9.4%). \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
 
-3. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026), Poster.
+3. **Jinrui Sun**, Tong Jia, Minghua He, Ying Li. Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026) (CCF-A).
 
 4. Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, **Jinrui Sun**, and Dan Pei. Too Many Cooks: Assessing the Need for Multi-Source Data in Microservice Failure Diagnosis. In the 2025 IEEE International Symposium on Software Reliability Engineering (ISSRE 2025). (CCF-B). \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
 
