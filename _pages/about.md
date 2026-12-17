@@ -42,7 +42,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
    <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
 
 3. **Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026) (CCF-A).
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026 Short Paper) (CCF-A).
 
 4. **Too Many Cooks: Assessing the Need for Multi-Source Data in Microservice Failure Diagnosis**.<br> 
    Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, <u>Jinrui Sun</u>, and Dan Pei. In the 2025 IEEE International Symposium on Software Reliability Engineering (ISSRE 2025). (CCF-B) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
@@ -54,8 +54,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2025-2026*, Luoyuehua Scholarship, Peking University.
 - *2025-2026*, Second Prize Scholarship for Key Software, Peking University.
 - *2023-2024*, **National Scholarship**, Ministry of Education of the P.R. China.
-- *2022-2023*, First Class Award Scholarship, Merit Student, Nankai University.
-- *2021-2022*, First Class Award Scholarship, Merit Student, Nankai University.
+- *2021-2023*, First Class Award Scholarship, Merit Student, Nankai University.
 
 
 # 📖 Educations
