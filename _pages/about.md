@@ -67,6 +67,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- *2026.11 - present*, Shoucai Recommendation Algorithm, Taobao & Tmall Group, Alibaba.
-- *2026.04 - 2026.10*, Ranking Group of Recommendation Model Department and AgentX Team, Kuaishou.
-<!-- - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
+- 2026.11 - present | <img src="{{ '/images/logos/alibaba.png' | relative_url }}" alt="Alibaba logo" style="height: 1.2em; width: auto; vertical-align: middle;"> **Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm**
+
+- 2026.04 - 2026.10 | <img src="{{ '/images/logos/kuaishou.jpg' | relative_url }}" alt="Kuaishou logo" style="height: 1.2em; width: auto; vertical-align: middle;"> **Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team**
