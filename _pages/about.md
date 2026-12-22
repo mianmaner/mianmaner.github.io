@@ -58,8 +58,8 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 
 
 # 📖 Educations
-- 2025.09 - 2028.06: <img src="{{ '/images/logos/peking.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.25em;"> Peking University, School of Software and Microelectronics, Beijing China.
-- 2021.09 - 2025.06: <img src="{{ '/images/logos/nankai-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.25em;"> Nankai University, School of Software, Tianjin China.
+- 2025.09 - 2028.06: <img src="{{ '/images/logos/peking.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.05em; vertical-align: middle; margin-right: 0.2em;"> Peking University, School of Software and Microelectronics, Beijing China.
+- 2021.09 - 2025.06: <img src="{{ '/images/logos/nankai-inline.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.05em; vertical-align: middle; margin-right: 0.2em;"> Nankai University, School of Software, Tianjin China.
 
 
 <!-- # 💬 Invited Talks
@@ -67,6 +67,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- 2026.11 - present: <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.25em;"> Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm
+- 2026.11 - present: <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.2em;"> Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm.
 
-- 2026.04 - 2026.10: <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.25em;"> Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team
+- 2026.04 - 2026.10: <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.2em;"> Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team.
