@@ -26,17 +26,17 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 <!-- - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - ~~*2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
-- *2026.08*, One paper has been accepted by EMNLP 2026. 🎉🎉
+- 2026.08: One paper has been accepted by EMNLP 2026. 🎉🎉
 
-- *2026.01*, One paper has been accepted by WWW 2026 (Selected as Oral, 317/3370, Top 9.4%). 🎉🎉
+- 2026.01: One paper has been accepted by WWW 2026 (Selected as Oral, 317/3370, Top 9.4%). 🎉🎉
 
-- *2025.07*, One paper has been accepted by ISSRE 2025 (Best Research Paper Candidate). 🎉🎉
+- 2025.07: One paper has been accepted by ISSRE 2025 (Best Research Paper Candidate). 🎉🎉
 
-****
+
 # 📝 Publications
 
 1. **HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
+   - <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
 
 2. **VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing**.<br>
    <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
@@ -51,15 +51,15 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
    Lei Tao, Shenglin Zhang, Zedong Jia, <u>Jinrui Sun</u>, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In the 2024 IEEE/ACM International Conference on Automated Software Engineering (ASE 2024). (CCF-A) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
 
 # 🏅 Honors and Awards
-- *2025-2026*, Luoyuehua Scholarship, Peking University.
-- *2025-2026*, Second Prize Scholarship for Key Software, Peking University.
-- *2023-2024*, **National Scholarship**, Ministry of Education of the P.R. China.
-- *2021-2023*, First Class Award Scholarship, Merit Student, Nankai University.
+- 2025-2026: Luoyuehua Scholarship, Peking University.
+- 2025-2026: Second Prize Scholarship for Key Software, Peking University.
+- 2023-2024: **National Scholarship**, Ministry of Education of the P.R. China.
+- 2021-2023: First Class Award Scholarship, Merit Student, Nankai University.
 
 
 # 📖 Educations
-- *2025.09 - 2028.06*, School of Software and Microelectronics, Peking University, Beijing China.
-- *2021.09 - 2025.06*, School of Software, Nankai University, Tianjin China.
+- 2025.09 - 2028.06: School of Software and Microelectronics, Peking University, Beijing China.
+- 2021.09 - 2025.06: School of Software, Nankai University, Tianjin China.
 
 
 <!-- # 💬 Invited Talks
@@ -67,6 +67,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- 2026.11 - present &#124; <img src="{{ '/images/logos/alibaba.png' | relative_url }}" alt="Alibaba logo" style="width: 3em; height: auto; vertical-align: middle; margin-right: 0.2em;"> **Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm**
+- **2026.11 - present** &#124; <img src="{{ '/images/logos/alibaba.png' | relative_url }}" alt="Alibaba logo" style="width: 3em; height: auto; vertical-align: middle; margin-right: 0.2em;"> **Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm**
 
-- 2026.04 - 2026.10 &#124; <img src="{{ '/images/logos/kuaishou-inline.jpg' | relative_url }}" alt="Kuaishou logo" style="width: 3em; height: auto; vertical-align: middle; margin-right: 0.2em;"> **Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team**
+- **2026.04 - 2026.10** &#124; <img src="{{ '/images/logos/kuaishou-inline.jpg' | relative_url }}" alt="Kuaishou logo" style="width: 3em; height: auto; vertical-align: middle; margin-right: 0.2em;"> **Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team**
