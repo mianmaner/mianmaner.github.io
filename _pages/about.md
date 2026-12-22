@@ -36,19 +36,19 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 # 📝 Publications
 
 1. **HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (<span class="venue-year">EMNLP 2026</span>). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
 
 2. **VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (<span class="venue-year">WWW 2026</span>). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
 
 3. **Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026) (CCF-A, Short Paper).
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (<span class="venue-year">ICSE 2026</span>) (CCF-A, Short Paper).
 
 4. **Too Many Cooks: Assessing the Need for Multi-Source Data in Microservice Failure Diagnosis**.<br> 
-   Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, <u>Jinrui Sun</u>, and Dan Pei. In the 2025 IEEE International Symposium on Software Reliability Engineering (ISSRE 2025). (CCF-B) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
+   Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, <u>Jinrui Sun</u>, and Dan Pei. In the 2025 IEEE International Symposium on Software Reliability Engineering (<span class="venue-year">ISSRE 2025</span>). (CCF-B) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
 
 5. **Giving Every Modality a Voice in Microservice Failure Diagnosis via Multimodal Adaptive Optimization**.<br>
-   Lei Tao, Shenglin Zhang, Zedong Jia, <u>Jinrui Sun</u>, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In the 2024 IEEE/ACM International Conference on Automated Software Engineering (ASE 2024). (CCF-A) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
+   Lei Tao, Shenglin Zhang, Zedong Jia, <u>Jinrui Sun</u>, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In the 2024 IEEE/ACM International Conference on Automated Software Engineering (<span class="venue-year">ASE 2024</span>). (CCF-A) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
 
 # 🏅 Honors and Awards
 - 2025-2026: Luoyuehua Scholarship, Peking University.
