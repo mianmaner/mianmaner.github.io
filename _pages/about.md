@@ -36,19 +36,19 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 # 📝 Publications
 
 1. **HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (<span class="venue-year">EMNLP 2026</span>). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). <span class="venue-meta">(Tsinghua-A)</span> \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
 
 2. **VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (<span class="venue-year">WWW 2026</span>). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (WWW 2026). <span class="venue-meta">(CCF-A, Selected as Oral, 317/3370, Top 9.4%)</span> \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
 
 3. **Exploring the Information Disorientation Problem in Program Repair under Relaxed Localization**.<br>
-   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (<span class="venue-year">ICSE 2026</span>) (CCF-A, Short Paper).
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the companion proceedings of the 2026 IEEE/ACM International Conference on Software Engineering (ICSE 2026) <span class="venue-meta">(CCF-A, Short Paper)</span>.
 
 4. **Too Many Cooks: Assessing the Need for Multi-Source Data in Microservice Failure Diagnosis**.<br> 
-   Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, <u>Jinrui Sun</u>, and Dan Pei. In the 2025 IEEE International Symposium on Software Reliability Engineering (<span class="venue-year">ISSRE 2025</span>). (CCF-B) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
+   Shenglin Zhang, Xiaoyu Feng, Runzhou Wang, Minghua Ma, Wenwei Gu, Yongqian Sun, Zedong Jia, <u>Jinrui Sun</u>, and Dan Pei. In the 2025 IEEE International Symposium on Software Reliability Engineering (ISSRE 2025). <span class="venue-meta">(CCF-B)</span> \[[paper](https://nkcs.iops.ai/wp-content/uploads/2026/01/Too_Many_Cooks_Assessing_the_Need_for_Multi-Source_Data_in_Microservice_Failure_Diagnosis.pdf)\] \[[code](https://github.com/flyingnobe/Empirical-Study-on-Multi-source-Failure-Diagnosis)\]
 
 5. **Giving Every Modality a Voice in Microservice Failure Diagnosis via Multimodal Adaptive Optimization**.<br>
-   Lei Tao, Shenglin Zhang, Zedong Jia, <u>Jinrui Sun</u>, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In the 2024 IEEE/ACM International Conference on Automated Software Engineering (<span class="venue-year">ASE 2024</span>). (CCF-A) \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
+   Lei Tao, Shenglin Zhang, Zedong Jia, <u>Jinrui Sun</u>, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In the 2024 IEEE/ACM International Conference on Automated Software Engineering (ASE 2024). <span class="venue-meta">(CCF-A)</span> \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
 
 # 🏅 Honors and Awards
 - 2025-2026: Luoyuehua Scholarship, Peking University.
@@ -67,6 +67,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- 2026.11 - present: <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.1em; vertical-align: middle; margin-right: 0.1em;">&#8239;Alibaba Taobao & Tmall Group, Shoucai Recommendation Algorithm, RecGPT Team.
+- 2026.11 - present: <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.1em; vertical-align: middle; margin-right: 0.1em;">&#8239;**Alibaba** Taobao & Tmall Group, Shoucai Recommendation Algorithm, RecGPT Team.
 
-- 2026.04 - 2026.10: <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.1em;">&#8239;Kuaishou, Recommendation Model Department, Ranking Team & AgentX Team.
+- 2026.04 - 2026.10: <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.1em;">&#8239;**Kuaishou**, Recommendation Model Department, Ranking Team & AgentX Team.
