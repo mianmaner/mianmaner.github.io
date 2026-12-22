@@ -36,7 +36,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 # 📝 Publications
 
 1. **HierDiff: Enhancing LLMs for Commit Message Generation with Hierarchical Diffs**.<br>
-   - <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
+   <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). (Tsinghua-A) \[[paper](https://aclanthology.org/2026.findings-emnlp.451/)\] \[[code](https://github.com/mianmaner/HierDiff)\]
 
 2. **VarParser: Unleashing the Neglected Power of Variables for LLM-based Log Parsing**.<br>
    <u>Jinrui Sun</u>, Tong Jia, Minghua He, Ying Li. In the 2026 ACM Web Conference (WWW 2026). (CCF-A, Selected as Oral, 317/3370, Top 9.4%) \[[paper](https://dl.acm.org/doi/10.1145/3774904.3792095)\] \[[code](https://github.com/mianmaner/VarParser)\]
@@ -67,6 +67,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- **2026.11 - present** &#124; <img src="{{ '/images/logos/alibaba.png' | relative_url }}" alt="Alibaba logo" style="width: 3em; height: auto; vertical-align: middle; margin-right: 0.2em;"> **Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm**
+- 2026.11 - present &#124; <img src="{{ '/images/logos/alibaba.png' | relative_url }}" alt="Alibaba logo" style="height: 1em; width: auto; vertical-align: middle; margin-right: 0.2em;"> Alibaba, Taobao & Tmall Group, Shoucai Recommendation Algorithm
 
-- **2026.04 - 2026.10** &#124; <img src="{{ '/images/logos/kuaishou-inline.jpg' | relative_url }}" alt="Kuaishou logo" style="width: 3em; height: auto; vertical-align: middle; margin-right: 0.2em;"> **Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team**
+- 2026.04 - 2026.10 &#124; <img src="{{ '/images/logos/kuaishou-inline.jpg' | relative_url }}" alt="Kuaishou logo" style="height: 1em; width: auto; vertical-align: middle; margin-right: 0.2em;"> Kuaishou, Recommendation Model Department, Ranking Team and AgentX Team
