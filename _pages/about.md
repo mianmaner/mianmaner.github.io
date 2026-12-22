@@ -58,7 +58,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 
 
 # 📖 Educations
-- 2025.09 - 2028.06: <img src="{{ '/images/logos/peking.png' | relative_url }}" alt="" style="height: 1.17em; width: 1.17em; vertical-align: middle; margin-right: 0.1em;">&#8239;Peking University, School of Software and Microelectronics, Beijing China.
+- 2025.09 - 2028.06: <img src="{{ '/images/logos/peking.png' | relative_url }}" alt="" style="height: 1.19em; width: 1.19em; vertical-align: middle; margin-right: 0.1em;">&#8239;Peking University, School of Software and Microelectronics, Beijing China.
 - 2021.09 - 2025.06: <img src="{{ '/images/logos/nankai-inline.png' | relative_url }}" alt="" style="height: 1.17em; width: 1.17em; vertical-align: middle; margin-right: 0.1em;">&#8239;Nankai University, School of Software, Tianjin China.
 
 
@@ -69,4 +69,4 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 # 💻 Internships
 - 2026.11 - present: <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.1em; vertical-align: middle; margin-right: 0.1em;">&#8239;Alibaba Taobao & Tmall Group, Shoucai Recommendation Algorithm, RecGPT Team.
 
-- 2026.04 - 2026.10: <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.08em; width: 1.08em; vertical-align: middle; margin-right: 0.1em;">&#8239;Kuaishou, Recommendation Model Department, Ranking Team & AgentX Team.
+- 2026.04 - 2026.10: <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; margin-right: 0.1em;">&#8239;Kuaishou, Recommendation Model Department, Ranking Team & AgentX Team.
