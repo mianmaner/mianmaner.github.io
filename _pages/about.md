@@ -51,7 +51,7 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
    Lei Tao, Shenglin Zhang, Zedong Jia, <u>Jinrui Sun</u>, Minghua Ma, Zhengdan Li, Yongqian Sun, Canqun Yang, Yuzhi Zhang, Dan Pei. In the 2024 IEEE/ACM International Conference on Automated Software Engineering <span class="venue-meta">(ASE 2024, CCF-A)</span> \[[paper](https://nkcs.iops.ai/wp-content/uploads/2024/10/ASE24-Medicine.pdf)\] \[[code](https://github.com/AIOps-Lab-NKU/Medicine)\]
 
 # 🏅 Honors and Awards
-- 2025-2026: Luoyuehua Scholarship, Peking University.
+- 2025-2026: Luoyuehua Scholarship, Merit Student, Peking University.
 - 2025-2026: Second Prize Scholarship for Key Software, Peking University.
 - 2023-2024: **National Scholarship**, Ministry of Education of the P.R. China.
 - 2021-2023: First Class Award Scholarship, Merit Student, Nankai University.
