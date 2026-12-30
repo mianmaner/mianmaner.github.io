@@ -67,6 +67,6 @@ Welcome! I'm **Jinrui Sun(孙锦瑞)**, I completed my undergraduate studies at 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
-- 2026.11 - present \| <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.1em; vertical-align: middle; transform: translateY(-0.08em); margin-right: 0.1em;">&#8239;**Alibaba**, Taobao & Tmall Group, Shoucai Recommendation Algorithm.
+- 2026.11 - present \| <img src="{{ '/images/logos/taobao-inline.png' | relative_url }}" alt="" style="height: 1.1em; width: 1.1em; vertical-align: middle; transform: translateY(-0.08em); margin-right: 0.1em;">&#8239;Alibaba Taobao & Tmall Group, Shoucai Recommendation Algorithm.
 
-- 2026.04 - 2026.10 \| <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; transform: translateY(-0.08em); margin-right: 0.1em;">&#8239;**Kuaishou**, Recommendation Model Department, Ranking Group & AgentX Team.
+- 2026.04 - 2026.10 \| <img src="{{ '/images/logos/kuaishou-inline.png' | relative_url }}" alt="" style="height: 1.05em; width: 1.05em; vertical-align: middle; transform: translateY(-0.08em); margin-right: 0.1em;">&#8239;Kuaishou Recommendation Model Department, Ranking Group and AgentX Team.
